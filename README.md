@@ -1,19 +1,19 @@
 # FarmLink Price Intelligence
 
-Daily wholesale and retail price forecasting for Sri Lankan vegetable markets,
-built as a sourcing-desk tool. The question it answers: what will this crop cost
-in a week or a month, and how wide is the uncertainty band I should quote a
-buyer against?
+Daily wholesale and retail vegetable price forecasting, built as a sourcing-desk
+tool. The question it answers: what will this crop cost in a week or a month,
+and how wide is the uncertainty band I should quote a buyer against?
 
-Built during a Data Analyst internship at [FarmLink](https://www.farmlink.lk/),
-an IIT Madras-incubated agri supply-chain startup running a farmer-to-buyer
-platform across Sri Lanka.
+Built during a Data Analyst internship at FarmLink, an IIT Madras-incubated
+Indian agri supply-chain startup. My scope was the pipeline and the models; the
+team runs them on FarmLink's internal data.
 
-FarmLink's internal transaction data is confidential, so this is a prototype
-validated end to end on public data instead: 125,576 real daily price
-observations from Central Bank of Sri Lanka daily reports. The pipeline,
-modelling and evaluation are production-shaped; the inputs are a public proxy
-for the internal feed.
+That internal transaction data is confidential, so this repository develops and
+validates the pipeline end to end on a public dataset instead: 125,576 real daily
+vegetable price observations (2016-2026) from Central Bank of Sri Lanka daily
+reports. I picked it because it is a large, already-cleaned, decade-long daily
+series, which is what a forecasting pipeline needs to be tested properly. The
+pipeline is source-agnostic; only the input feed is a stand-in.
 
 ---
 
